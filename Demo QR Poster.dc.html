@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; }
+  </style>
+</helmet>
+
+<div style="width:1600px; height:1480px; position:relative; font-family:'Inter',system-ui,sans-serif; overflow:hidden; display:flex; flex-direction:column;">
+
+  <img src="uploads/SmartTechnology-S3-BreakThroughPlateaus_d2b4db12-a6bb-4936-b69f-b14c00eb91e9 (1).webp" alt="Tonal in use at home" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 8%; display:block;">
+  <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(10,15,18,0.55) 0%, rgba(10,15,18,0.45) 16%, rgba(10,15,18,0.68) 30%, rgba(10,15,18,0.90) 44%, #0a0f12 55%, #0a0f12 100%);"></div>
+
+  <div style="position:relative; z-index:1; height:100%; display:flex; flex-direction:column;">
+
+    <div style="padding:96px 120px 0; display:flex; flex-direction:column; align-items:center; text-align:center;">
+      <img src="uploads/tonal-logo-transparent.png" alt="Tonal logo" style="height: 150px; width: auto; margin-bottom: 130px">
+
+      <div style="font-family:'Inter'; font-size:48px; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:#f3fbff; margin-bottom:44px;">WANT TO TRY TONAL LATER?</div>
+
+      <h2 style="font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:88px; letter-spacing:0.005em; line-height:1.0; color:#f3fbff; text-align:center; margin:0 0 56px; max-width:1400px;">Scan to Book Your Demo</h2>
+
+      <div style="width:560px; height:560px; background:#eafff2; border-radius:36px; box-shadow:0 30px 70px rgba(0,0,0,0.5); border:1px solid rgba(81,222,162,0.35); display:flex; align-items:center; justify-content:center; padding:32px; box-sizing:border-box;">
+        <img src="{{ qrImageUrl }}" alt="QR code to book a Tonal demo" style="width:100%; height:100%; object-fit:contain; display:block;">
+      </div>
+
+      <div style="margin-top:24px; font-family:'Inter'; font-size:22px; font-weight:700; color:#71fbbd;">15–30 min · with a Tonal specialist</div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:flex-start; padding:36px 120px 60px; text-align:center;">
+      
+      <h1 style="font-family:'Big Shoulders Display',sans-serif; font-weight:800; font-size:52px; letter-spacing:0.005em; line-height:1.04; color:#f3fbff; margin:0 0 16px; max-width:1200px;">The Ultimate Strength Training System</h1><p style="font-family:'Inter'; font-size:22px; font-weight:500; color:#dfe3e7; line-height:1.4; margin:0; max-width:880px;">Get the expertise of a personal trainer and a full gym — in your home.</p>
+    </div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const BOOKING_URL = 'https://8eee8eb6-89d3-4a03-97ec-65e92108eb23.claudeusercontent.com/v1/design/projects/8eee8eb6-89d3-4a03-97ec-65e92108eb23/serve/Book%20a%20Demo.dc.html?t=2aeb9f03cdb793365f41b13d1b1760d8c0094a030ffa48c54dcb2b540d2afe96.e03b0178-c9a9-4ad0-b329-b9462772ef0e.32a1d7f5-a7fe-4e4f-9d3e-690e526cd6e3.1784917858.fp&direct=1';
+
+class Component extends DCLogic {
+  renderVals() {
+    const qrImageUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=548x548&margin=0&color=0a0f12&bgcolor=eafff2&data=' + encodeURIComponent(BOOKING_URL);
+    return { qrImageUrl };
+  }
+}
+</script>
+</body>
+</html>
